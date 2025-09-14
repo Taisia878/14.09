@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+let num1 = parseInt(prompt("Введите число: "))
+        let symbol = prompt("Введите знак: ")
+        let num2 = parseInt(prompt("Введите число: "))
+        
+        switch (symbol) {
+            case '+':
+                let rez = num1 + num2;
+                document.write(rez)
+                break;
+            case'-':
+            let rez1 = num1 - num2;
+            document.write(rez1)
+                break;
+                case '*':
+                    let rez2 = num1 * num2;
+                    document.write(rez2)
+                break;
+                case '/':
+                    if(num2 == 0)
+                    {
+                        alert("Erorr")
+                    }
+                    let rez3 = num1 / num2;
+                    document.write(rez3)
+                break;
+
+                default:
+                    document.write(Erorr)
+        }
+    
+    </script>
+</body>
+</html>
